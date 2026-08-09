@@ -1,1 +1,2 @@
-# MSC_Nastran_Solving_Error75
+The SPC was fixed in All DOF, changed to DOF=3 only fixed. The improper SPC might lead to the error or faulty analysis check and fix the accurate DOF.
+
